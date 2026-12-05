@@ -1,0 +1,86 @@
+# ---------- Python ----------
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# ---------- 虚拟环境 ----------
+.venv/
+venv/
+env/
+ENV/
+.python-version
+
+# ---------- PyCharm / IDE ----------
+.idea/
+.vscode/
+*.iml
+*.iws
+*.ipr
+
+# ---------- Jupyter ----------
+.ipynb_checkpoints/
+
+# ---------- 测试 / 覆盖率 ----------
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.nox/
+
+# ---------- 缓存 ----------
+.cache/
+.mypy_cache/
+.ruff_cache/
+
+# ---------- 操作系统 ----------
+.DS_Store
+Thumbs.db
+
+# ---------- 模型权重 / checkpoint ----------
+# 大文件不要进 Git，用 Git LFS 或对象存储
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.ckpt
+*.onnx
+*.h5
+checkpoints/
+runs/
+outputs/
+
+# ---------- 数据集 / arrow 文件 ----------
+datasets/
+data/
+*.arrow
+*.parquet
+*.csv
+*.jsonl
+
+# ---------- Hugging Face 缓存 ----------
+.cache/huggingface/
+~/.cache/huggingface/
+hf_cache/
+
+# ---------- 日志 ----------
+*.log
+logs/
+
+# ---------- 环境变量 / 密钥 ----------
+.env
+.env.*
+*.secret
+
+# ---------- 临时文件 ----------
+tmp/
+temp/
+*.tmp
+*.bak
+
+scripts/
